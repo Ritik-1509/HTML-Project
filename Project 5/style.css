@@ -1,0 +1,109 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.f-jost{
+  font-family: "Jost", sans-serif;
+}
+
+.f-roboto{
+     font-family: "Roboto", sans-serif;
+     font-weight: 400;
+}
+
+.color-1{
+    color:#2C541D;
+}
+
+.bg-color-1{
+    background-color: #2C541D;
+}
+
+.txt-1{
+ font-size: smaller;
+}
+
+.txt-2{
+    font-size: 1.5rem;
+}
+
+.lt-sp{
+    letter-spacing: 0.5rem;
+}
+
+.cmn-btn
+{
+    background-color: #74A84A;
+    color: white;
+    font-size: smaller;
+    padding-inline: 2rem;
+    padding-block: 0.7rem;
+    letter-spacing: 0.1rem;
+}
+
+::selection
+{
+    background-color: #2C541D;
+    color: white;
+}
+
+
+
+
+.first-sec{
+    background-image: url(./assets/images/Banner.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.nav-ltxt{
+    font-size: 10px;
+    padding: 2rem;
+}
+
+.hero-sec{
+    padding-top: 6rem ;
+    padding-bottom: 7em;
+}
+
+.hero-head{
+    font-size: 4rem;
+}
+
+.hero-sub-head{
+    font-size: 2rem;
+    letter-spacing: 0.3rem;
+    font-weight: 300;
+    color: black;
+}
+
+.fourth-sec{
+    background-image: url(./assets/images/Call-to-action.jpg);
+    background-size: cover;
+    background-position: center;
+    padding-block: 1rem;
+}
+
+.fourth-sec-div{
+    padding-block: 5rem;
+}
+
+.fourth-sec-head{
+    font-size: 2rem;
+    color: #2C541D;
+    letter-spacing: 0.25rem;
+}
+
+.fourth-sec-div p {
+    font-size: 0.8rem;
+}
+
+.about-sec{
+    padding-block: 10rem;
+}
+
+.about-head{
+    font-size: 4rem;
+}
